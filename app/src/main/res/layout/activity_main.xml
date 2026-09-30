@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@color/bg" android:fillViewport="true">
+<LinearLayout
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:orientation="vertical" android:background="@color/bg">
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="20dp">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Mic Router Lite" android:textColor="@color/textPrimary"
+            android:textSize="24sp" android:textStyle="bold"/>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginTop="4dp">
+            <View android:id="@+id/statusDot" android:layout_width="10dp" android:layout_height="10dp"
+                android:background="@drawable/dot_idle" android:layout_marginEnd="8dp"/>
+            <TextView android:id="@+id/statusText" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Not running" android:textColor="@color/textSecondary" android:textSize="13sp"/>
+        </LinearLayout>
+    </LinearLayout>
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:gravity="center_vertical"
+        android:layout_marginStart="20dp" android:layout_marginEnd="16dp" android:layout_marginBottom="6dp">
+        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+            android:text="MICROPHONE INPUT — forced device" android:textColor="@color/textSecondary" android:textSize="12sp"/>
+        <TextView android:id="@+id/refreshBtn" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="⟳ Refresh" android:textColor="@color/accent" android:textSize="12sp"
+            android:textStyle="bold" android:padding="8dp"/>
+    </LinearLayout>
+    <Spinner android:id="@+id/micSpinner" android:layout_width="match_parent" android:layout_height="52dp"
+        android:layout_marginHorizontal="16dp" android:layout_marginBottom="14dp"
+        android:background="@drawable/card_bg" android:popupBackground="@color/surface"
+        android:paddingStart="14dp" android:paddingEnd="14dp"/>
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:background="@color/surfaceAlt"
+        android:padding="16dp" android:layout_marginHorizontal="16dp" android:layout_marginBottom="12dp">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Mic level (your recording)" android:textColor="@color/textSecondary" android:textSize="12sp"/>
+        <ProgressBar android:id="@+id/level" style="?android:attr/progressBarStyleHorizontal"
+            android:layout_width="match_parent" android:layout_height="8dp" android:max="100"
+            android:layout_marginTop="6dp" android:progressTint="@color/accent"/>
+    </LinearLayout>
+
+    <Button android:id="@+id/toggleBtn" android:text="Start"
+        android:layout_width="match_parent" android:layout_height="52dp"
+        android:layout_marginHorizontal="16dp" android:background="@drawable/btn_primary"
+        android:textColor="#FFFFFF" android:textStyle="bold" android:textAllCaps="false"/>
+
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="LIVE LOG" android:textColor="@color/textSecondary"
+        android:textSize="12sp" android:layout_marginStart="20dp" android:layout_marginTop="14dp" android:layout_marginBottom="4dp"/>
+
+    <ScrollView android:layout_width="match_parent" android:layout_height="260dp"
+        android:background="@color/surface" android:layout_margin="16dp" android:padding="10dp">
+        <TextView android:id="@+id/logView" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:textColor="@color/textSecondary" android:textSize="10.5sp" android:fontFamily="monospace"/>
+    </ScrollView>
+</LinearLayout>
+</ScrollView>

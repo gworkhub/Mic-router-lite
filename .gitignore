@@ -1,0 +1,18 @@
+*.iml
+.gradle/
+/local.properties
+.idea/
+.DS_Store
+/build/
+/captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+
+# Gradle wrapper cache (kept: gradlew, gradlew.bat, gradle-wrapper.jar/properties)
+gradle-wrapper.jar.orig
+
+# Keystore files — never commit signing keys
+*.jks
+*.keystore

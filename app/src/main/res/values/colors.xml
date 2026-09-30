@@ -1,0 +1,9 @@
+<resources>
+    <color name="bg">#0F1115</color>
+    <color name="surface">#1B1E26</color>
+    <color name="surfaceAlt">#242833</color>
+    <color name="accent">#4F8CFF</color>
+    <color name="good">#3DDC84</color>
+    <color name="textPrimary">#F2F4F8</color>
+    <color name="textSecondary">#9AA3B2</color>
+</resources>
