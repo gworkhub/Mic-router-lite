@@ -132,6 +132,11 @@ unknown sources for your file manager / browser).
 Issues and PRs welcome — especially reports of which phones/games this does
 and doesn't work for, so the README's expectations stay honest.
 
+## Attribution
+
+If you build something using Mic Router Lite, credit and a link back to this
+repository are appreciated.
+
 ## License
 
 [MIT](LICENSE)
